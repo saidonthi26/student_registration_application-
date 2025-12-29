@@ -1,0 +1,138 @@
+/* Global reset */
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #f4f6f8;
+  color: #333;
+}
+
+/* Main container */
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card layout */
+.card {
+  background: #ffffff;
+  width: 420px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Headings */
+h2, h3, h4 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+/* Form groups */
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Inputs */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 10px;
+  background: #3498db;
+  border: none;
+  color: white;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+/* Secondary button */
+.secondary-btn {
+  background: #95a5a6;
+}
+
+.secondary-btn:hover {
+  background: #7f8c8d;
+}
+
+/* Messages */
+.success {
+  color: #27ae60;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.error {
+  color: #e74c3c;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Course list */
+.course-list {
+  margin-top: 10px;
+}
+
+.course-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+/* Dashboard sections */
+.section {
+  margin-top: 20px;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+}
+
+/* Small text */
+.link-text {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.link-text button {
+  width: auto;
+  background: none;
+  color: #3498db;
+  padding: 0;
+  margin: 0;
+}
+
+.link-text button:hover {
+  text-decoration: underline;
+}
