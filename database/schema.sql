@@ -100,8 +100,3 @@ BEGIN
 END$$
 
 DELIMITER ;
-
-
-
-
-

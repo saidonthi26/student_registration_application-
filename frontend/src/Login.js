@@ -58,8 +58,6 @@ if (loggedInUser) {
 if (showRegister) {
   return <Register onBackToLogin={() => setShowRegister(false)} />;
 }
-
-
   return (
   <div className="container">
     <div className="card">

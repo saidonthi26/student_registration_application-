@@ -1,4 +1,3 @@
-import React from "react";
 import StudentRegister from "./StudentRegister";
 
 function Register({ onBackToLogin }) {

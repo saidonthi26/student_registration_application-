@@ -37,13 +37,13 @@ router.get("/available/:studentId/:collegeId", (req, res) => {
 FROM college_courses cc
 JOIN courses c
     ON cc.course_id = c.course_id
-WHERE cc.college_id = 9
+WHERE cc.college_id = ?
   AND c.course_id NOT IN (
         SELECT cc.course_id
         FROM student_courses sc
         JOIN college_courses cc
             ON sc.college_course_id = cc.id
-        WHERE sc.student_id = 7
+        WHERE sc.student_id = ?
   )
   `;
 
